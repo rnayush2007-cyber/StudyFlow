@@ -146,6 +146,7 @@ Academic records can be backed up manually to the cloud. Uploaded study material
 B.Tech Biotechnology Student
 
 GitHub: [@rnayush2007-cyber](https://github.com/rnayush2007-cyber)
+App link: https://rnayush2007-cyber.github.io/StudyFlow/
 
 ---
 
